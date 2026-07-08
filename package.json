@@ -1,0 +1,13 @@
+{
+  "name": "awesome-ai-governance",
+  "version": "1.0.0",
+  "description": "A curated list of frameworks, standards, regulations, and tools for enterprise AI governance, risk, security, and compliance.",
+  "private": true,
+  "scripts": {
+    "test": "awesome-lint"
+  },
+  "devDependencies": {
+    "awesome-lint": "^0.18.0"
+  },
+  "license": "CC0-1.0"
+}
