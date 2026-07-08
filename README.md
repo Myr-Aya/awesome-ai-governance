@@ -4,7 +4,7 @@
 
 AI governance guidance is scattered across standards bodies, regulators, security communities, and technology vendors. This list gathers the most operationally relevant frameworks, standards, regulatory instruments, and tools for enterprise AI governance, risk, security, and compliance, each linked to its primary source.
 
-Every entry is also mapped onto a four-layer GRC operating model (Organization, Governance, Risk, Compliance) and made searchable by practitioner role in the interactive [AI Governance, Security & Safety Framework Navigator](https://www.mind-xo.com/ai-governance-framework-navigator/), maintained by [MindXO](https://www.mind-xo.com). See [Selection Criteria](#selection-criteria) for how entries are chosen.
+Every entry is also mapped onto a four-layer GRC operating model (Organization, Governance, Risk, Compliance) and made searchable by practitioner role in the interactive [AI Governance, Security & Safety Framework Navigator](https://www.mind-xo.com/ai-governance-framework-navigator/), maintained by [MindXO](https://www.mind-xo.com). See the selection criteria below for how entries are chosen.
 
 ## Contents
 
@@ -17,8 +17,6 @@ Every entry is also mapped onto a four-layer GRC operating model (Organization, 
 - [Evaluation, Measurement & Testing](#evaluation-measurement--testing)
 - [Selection Criteria](#selection-criteria)
 - [Related Resources](#related-resources)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Governance & Management Systems
 
@@ -113,26 +111,23 @@ Benchmarks, evaluation methodologies, and test platforms that turn risk and safe
 
 The list is deliberate, not exhaustive. Every candidate is tested against five filters:
 
-1. **Operational relevance.** It must offer guidance, controls, requirements, or risk taxonomies an enterprise governance, risk, security, or compliance team can act on. Pure research is excluded unless it has reached practitioner-reference status.
-2. **Authority or adoption.** It comes from a standards body, a government or regulator, an established security or risk community, or a technology vendor whose framework has cross-industry reference status.
-3. **Functional coverage.** Entries are chosen so that every layer of the GRC operating model, and every cross-cutting domain, is represented.
-4. **Geographic relevance.** Global-first, with strong US, EU, GCC, Singapore, and Korea coverage. Region-specific overlays are added case by case.
-5. **Currency.** Currently published, in active draft, or under active revision. Superseded versions and abandoned projects are dropped.
+1. Operational relevance. Every entry offers guidance, controls, requirements, or risk taxonomies an enterprise governance, risk, security, or compliance team can act on. Pure research is excluded unless it has reached practitioner-reference status.
+2. Authority or adoption. Every entry comes from a standards body, a government or regulator, an established security or risk community, or a technology vendor whose framework has cross-industry reference status.
+3. Functional coverage. Entries are chosen so that every layer of the GRC operating model, and every cross-cutting domain, is represented.
+4. Geographic relevance. Global-first, with strong US, EU, GCC, Singapore, and Korea coverage. Region-specific overlays are added case by case.
+5. Currency. Every entry is currently published, in active draft, or under active revision. Superseded versions and abandoned projects are dropped.
 
 Deliberately excluded: general-purpose cybersecurity frameworks not adapted for AI, vendor product documentation, academic preprints without practitioner adoption, national AI strategies and vision documents, and most tooling (measurement platforms such as NIST Dioptra and OWASP AIVSS are the exception).
 
 ## Related Resources
 
-- [AI Governance, Security & Safety Framework Navigator](https://www.mind-xo.com/ai-governance-framework-navigator/) - The interactive version of this list, mapping every entry onto the GRC operating model with role and domain filters.
-- [AI Safety Organizations Atlas](https://www.mind-xo.com/ai-safety-organizations-atlas/) - Companion map of the institutions, labs, and bodies shaping AI safety and governance.
-- [MindXO](https://www.mind-xo.com) - AI governance and risk management practice that maintains this list.
+- [AI Safety Organizations Atlas](https://www.mind-xo.com/ai-safety-organizations-atlas/) - Companion map of the institutions, labs, and bodies shaping AI safety and governance, from the same team.
+- [MindXO Research](https://www.mind-xo.com/research/) - Applied research on AI governance, risk taxonomies, and system reliability that informs this list.
 
 ## Contributing
 
 Contributions are welcome. Read the [contribution guidelines](contributing.md) first, then open a pull request. In short: one entry per line, linked to its primary source, with a concise one-sentence description, placed in the domain section it best fits.
 
-## License
+---
 
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, MindXO has waived all copyright and related or neighboring rights to this work. See [LICENSE](license) for details.
+To the extent possible under law, MindXO has waived all copyright and related or neighboring rights to this work under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

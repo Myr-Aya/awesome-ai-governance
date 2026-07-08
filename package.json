@@ -3,6 +3,12 @@
   "version": "1.0.0",
   "description": "A curated list of frameworks, standards, regulations, and tools for enterprise AI governance, risk, security, and compliance.",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Myr-Aya/awesome-ai-governance.git"
+  },
+  "homepage": "https://github.com/Myr-Aya/awesome-ai-governance#readme",
+  "bugs": "https://github.com/Myr-Aya/awesome-ai-governance/issues",
   "scripts": {
     "test": "awesome-lint"
   },
