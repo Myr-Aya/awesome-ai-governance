@@ -106,6 +106,7 @@ Benchmarks, evaluation methodologies, and test platforms that turn risk and safe
 - [NIST AI 700-1: GenAI Pilot Study on Text-to-Text Evaluation](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-1.pdf) - Pilot methodology for systematically evaluating text-to-text generative AI outputs.
 - [NIST AI 800-2: Practices for Automated Benchmark Evaluations of Language Models](https://www.nist.gov/news-events/news/2026/01/towards-best-practices-automated-benchmark-evaluations) - Draft best practices for evaluating LLMs and AI agents through automated benchmarks.
 - [ISO/IEC TR 24029-1:2021: Assessment of the Robustness of Neural Networks](https://www.iso.org/standard/77609.html) - Methods for assessing neural-network robustness against adversarial inputs and distributional shift.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) — Connectors and runnable examples for measuring AI application and agent outputs and retaining evidence linked to those measurements. Live measurements use the NeoMundi API.
 
 ## Selection Criteria
 
